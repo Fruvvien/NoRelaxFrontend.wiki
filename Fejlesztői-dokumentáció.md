@@ -13,6 +13,7 @@
 - **Natív CSS** – egyedi stílusokhoz, finomhangoláshoz
 
 ## Projekt folder struktúrája (Nagyjáboli struktúrát nyújt, nincs minden felhasznált mappa felmutatva itt)
+```
 📂 src
 ├── 📂 assets                     # Oldalon használt képek mappáit tárolja (footerImages, landingpage, loginImages, navbarImages, pageImages)
 │   ├── 📂 landingpage            # Landing oldalon használt képek
@@ -62,7 +63,7 @@
 ├── App.tsx                       # Fő alkalmazás komponens
 ├── index.tsx                     # Belépési pont
 └── styles.css                    # Globális stílusok
-
+```
 ## Environment file:
 
 `export const environment = {
